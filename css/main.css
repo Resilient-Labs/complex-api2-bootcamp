@@ -1,0 +1,14 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../image/lucky3.png);
+  background-repeat: no-repeat, repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+p, button, span, h1 {
+  color:red;
+}
