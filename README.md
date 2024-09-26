@@ -1,22 +1,8 @@
-# 📊 Project: Complex API 2
+# Project: Complex API 2 (Rick and Morty)
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+This project features the show Rick and Morty by showing a character's name once the 'Press Here' button is selected, with the character GIF to follow. It is made using a Rick and Morty and Giphy API.
 
-### How to submit your code for review:
+# Details
+Languages used — JavaScript, HTML5, CSS3.
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
-
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+![rick-morty](https://user-images.githubusercontent.com/88905557/135734673-d10a6732-4206-4dd3-8adb-0e1cafea4c48.png)
