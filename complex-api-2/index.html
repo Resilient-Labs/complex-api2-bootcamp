@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="This is where your description goes">
+    	<meta name="keywords" content="one, two, three">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Complex API #2</title>
+		<!-- external CSS link -->
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+	<body>
+		<header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-chart-line"></i> Finance Tracker
+            </div>
+            <ul>
+                <li><i class="fas fa-home"></i> Home</li>
+                <li><i class="fas fa-money-bill-wave"></i> Exchange Rates</li>
+                <li><i class="fas fa-info-circle"></i> About</li>
+                <li><i class="fas fa-envelope"></i> Contact</li>
+            </ul>
+        </nav>
+    </header>
+        <h1>Get the currency exchange by country</h1>
+        <label for="location">Enter a  country:</label>
+        <input type="text" id="country" placeholder="e.g., Spain, Bangladesh, South Africa" required>
+        <button type="button" name="button">currency</button>
+        <ul id="countryUl"></ul>
+		<ul id="exchangeUl"></ul>
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
