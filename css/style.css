@@ -1,0 +1,61 @@
+/* Box Model Hack */
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+#bookForm {
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-content: center;
+
+}
+h1 {
+ font-size: 38px;
+ height: 50px;
+}
+
+#bookAuthorInput{
+  height: 30px;
+  width: 400px;
+  font-size:16px;
+  display:flex;
+  justify-content: center;
+  align-self: center;
+} 
+
+
+#submitBookAuthor {
+font-size: 16px;
+cursor: pointer;
+width: 200px;
+display:flex;
+justify-content: center;
+align-self: center;
+margin-top: 20px;
+}
+
+button:hover{
+  background-color:cornflowerblue;
+}
+
+
+#results{
+margin: 20px;
+font-size: 16px;
+width: 50vh;
+height: 10vh;
+border: 1px solid black;
+margin-top: 40px;
+
+}
