@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="description" content="This is where your description goes">
+	<meta name="keywords" content="one, two, three">
+
+	<title>COVID Data By Country</title>
+
+	<!-- external CSS link -->
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+	<!-- Search form -->
+	<form id="searchForm">
+		<fieldset>
+			<legend><h2>Make your selection</h2></legend>
+			<input type="text" id="countryName" placeholder="Country">
+
+			<!-- Submit button -->
+			<button type="button" id="submitBtn">Submit</button>
+		</fieldset>
+	</form>
+
+	<!-- Result section -->
+	<div id="report">
+		<h1>COVID Report</h1>
+		<section class="reportList">
+			<img id="flagImg" src="" alt="Country Flag" width="200px" height="120px">
+			<h3 id="countryTitle"></h3>
+			<h3 id="capital"></h3>
+			<h3 id="confirmed"></h3>
+			<h3 id="deaths"></h3>
+			<h3 id="lastUpdate"></h3>
+			<h3 id="noData"></h3>
+		</section>
+		<h6>Data provided by <a href="https://covid19api.com/" target="_blank">COVID19API.COM</a></h6>
+	</div>
+
+	<script type="text/javascript" src="js/main.js"></script>
+</body>
+
+</html>
