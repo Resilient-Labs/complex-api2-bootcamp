@@ -41,6 +41,7 @@ function getNews() {
                 .then(res => res.json()) //parse response into a json
                 .then(covidData => {
                     console.log(covidData)
+                    //check if data exists
                     if (covidData.data && covidData.data.length > 0) {
                         confirmed.innerText = `Confirmed cases: ${covidData.data[0].confirmed}`
                         deaths.innerText = `Deaths: ${covidData.data[0].deaths}`
