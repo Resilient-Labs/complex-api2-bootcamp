@@ -1,22 +1,34 @@
-# 📊 Project: Complex API 2
+# 🍳 The Lazy Gourmet — Recipe + Nutrition Finder
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+A chill little app for food lovers who want to **search recipes, see ingredients, and check nutrition facts** without overcomplicating things.  
+Find a dish, follow the steps, and cook it your way — easy, tasty, and stress-free.
 
-### How to submit your code for review:
+[Link to project](https://complex-recipe-api.vercel.app/)
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+![screenshot](img/cook.png "The Lazy Gourmet — Recipe + Nutrition Finder")
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+---
+
+## How It’s Made:
+**Tech used:** HTML, CSS, JavaScript  
+
+The Lazy Gourmet uses two public APIs — **TheMealDB** for recipes and **OpenFoodFacts** for nutrition — to serve up ingredients, instructions, and nutrient info in one place.  
+The layout reads like a cookbook page, with a “Chef’s Note” ribbon and a cozy kitchen background that keeps everything warm and inviting.
+
+---
+
+## Optimizations
+- Add a “Favorites” section using localStorage  
+- Include measurement amounts for each ingredient  
+- Add smooth fade-ins for recipe steps  
+- Show related or random recipe suggestions  
+
+---
+
+## Lessons Learned
+- Combining multiple APIs cleanly into a single user flow  
+- Building a responsive UI that works across devices  
+- Balancing design readability with visual texture (backgrounds + overlays)  
+- Keeping a project fun while still polished and functional  
+
+---
