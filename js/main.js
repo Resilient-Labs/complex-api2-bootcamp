@@ -9,7 +9,6 @@ function getCountry() {
         .then(res => res.json())
         .then(data => {
             console.log(data)
-            //name, capital, region, altSpellings, callingCodes, alpha3Code
             document.querySelector(".name").innerText = data[0].name;
             document.querySelector(".capital").innerText = data[0].capital;
             document.querySelector(".region").innerText = data[0].region;
@@ -36,3 +35,5 @@ function getCountry() {
                 });
         })
 }
+
+// Michael Kazin helped me with these apis
