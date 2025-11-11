@@ -13,7 +13,7 @@ This is a web application that demonstrates complex API integration by using dat
 * Use returned data to make secondary API request
 * Display combined information from both API sources
 * Generate new Digimon with detailed information
-* Clean, organized data presentation
+* Clean, organized data presentatiom
 
 
 **Technologies**
